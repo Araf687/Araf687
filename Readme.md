@@ -1,7 +1,8 @@
 # Hi there 👋, I'm Araf  
 ### 💻 Software Engineer | ⚛️ Frontend Developer | 📱 React Native Enthusiast  
 
-I'm a passionate **Software Engineer** specializing in **frontend development** using React, React Native, and Next.js. I love creating **interactive, animation-driven interfaces** that blend functionality with elegant design.
+I'm a passionate **Software Engineer** specializing in **frontend development** using React, React Native, and Next.js.  
+I love creating **interactive, animation-driven interfaces** that blend functionality with elegant design.
 
 ---
 
@@ -37,8 +38,9 @@ I'm a passionate **Software Engineer** specializing in **frontend development** 
 ---
 
 ### 🌐 Connect with Me  
-📧 **Email:** arafyeasin@gmail.com
-💼 [LinkedIn]([https://www.linkedin.com/in/yourprofile])  
+📧 **Email:** arafyeasin@gmail.com  
+💼 [LinkedIn](https://www.linkedin.com/in/araf-yeasin)  
+
 ---
 
 > “Great design is invisible, but its impact is unforgettable.”
