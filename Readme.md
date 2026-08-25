@@ -1,4 +1,4 @@
-<img alt="Araf687's GitHub profile" src="dark_mode.svg" width="100%" />
+<img alt="Araf687's GitHub profile" src="dark_mode-2.svg" width="100%" />
 
 <div align="center">
 
