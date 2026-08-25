@@ -1,4 +1,6 @@
 # Hi there 👋, I'm Araf  
+
+<img alt="Araf687's GitHub profile" src="dark_mode.svg" width="100%" />
 ### 💻 Software Engineer | ⚛️ Frontend Developer | 📱 React Native Enthusiast  
 
 ### 🚀 About Me  
