@@ -32,9 +32,7 @@
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
 
 **Frontend**
 
@@ -49,7 +47,6 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel_APIs-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black)
@@ -60,10 +57,12 @@
 
 | Project | What it is | Built with |
 |---|---|---|
+| 🍜 **Deshi Shaad** | B2B iOS app for Bangladeshi food supply — independently built and published to the App Store | React Native, iOS |
+| 📚 **English Moja** | Digital learning platform — led the frontend and rebuilt the Android app from Flutter to React Native | React Native, Play Billing |
+| 🐄 **SHENA Platform** | Cattle muzzle biometric identification — ML service, admin panel and mobile app | React Native, Laravel, ML APIs |
+| 🏦 **Sena Microfinance** | Multi-tenant microfinance and cattle-insurance enrollment system with role-based workflows | React, TypeScript |
 | 🏠 **BREB Consumer App** | Mobile app for Bangladesh Rural Electrification Board consumers — bills, accounts, complaints | React Native, Laravel API |
-| 🌐 **Anfords Website** | Corporate site for Afords Bangladesh Limited | Next.js, Tailwind |
-| 💼 **Company HRMS** | In-house salary and loan management module | React, TypeScript |
-| 🧑‍🌾 **Farm Monitoring** *(concept)* | GIS-based satellite land monitoring for farmers | React, Mapping APIs |
+| ⚡ **BPDB App** | Consumer app for Bangladesh Power Development Board | React Native |
 
 ---
 
